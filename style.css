@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle, #111827, #000);
+  color: white;
+}
+
+/* App Wrapper */
+.app {
+  padding: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 40px;
+  color: #00ffcc;
+}
+
+header p {
+  color: #aaa;
+}
+
+header input {
+  margin-top: 15px;
+  padding: 12px;
+  width: 300px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+/* Status */
+#status {
+  text-align: center;
+  margin: 15px 0;
+  font-size: 18px;
+  color: cyan;
+}
+
+/* Grid */
+.crypto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 18px;
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.12);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Coin Header */
+.coin-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.coin-top img {
+  width: 35px;
+}
+
+/* Price */
+.price {
+  font-size: 26px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Change */
+.green {
+  color: lime;
+}
+
+.red {
+  color: crimson;
+}
